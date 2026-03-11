@@ -1,0 +1,17 @@
+body {
+    font-size: 24px;
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+    background-image: url(Cubone.jpg);
+    background-size:contain;
+    color: rgb(6, 6, 7);
+    margin: 0;
+    display: flex;
+    justify-content: center;
+    padding: 35px;
+}
+    
+
+
+#main-div{
+    text-align: center;
+}
